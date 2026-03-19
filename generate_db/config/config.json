@@ -1,0 +1,27 @@
+{
+  "development": {
+    "username": "admin",
+    "password": "wriy=8el6di",
+    "database": "lottohouse",
+    "host": "uncleall.codedee.systems",
+    "dialect": "mysql"
+  },
+  "development1": {
+    "username": "admin",
+    "password": "wriy=8el6di",
+    "database": "lottohouse_test",
+    "host": "uncleall.codedee.systems",
+    "dialect": "mysql"
+  },
+  "production": {
+    "username": "root",
+    "password": "%b8RAGsu}zawq3,r",
+    "database": "lottohouse",
+    "host": "45.76.150.230",
+    "dialect": "mysql"
+  },
+  "sqlite": {
+    "dialect": "sqlite",
+    "storage": "../database.sqlite"
+  }
+}

@@ -1,0 +1,35 @@
+# OS files
+.DS_Store
+Thumbs.db
+
+# IDE files
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Dependencies
+vendor/
+node_modules/
+generate_db/node_modules/
+
+# Application files
+app/logs/*
+!app/logs/index.html
+app/cache/*
+!app/cache/index.html
+sys/logs/*
+sys/cache/*
+
+# Database
+database.sqlite
+generate_db/database.sqlite
+
+# Environment files
+.env
+.env.local
+.env.*.local
+
+# Docker/Podman
+.nixpacks/
+.docker/

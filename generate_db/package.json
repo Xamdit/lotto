@@ -1,0 +1,15 @@
+{
+  "name": "generate_db",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "migrate": "sequelize-cli db:migrate --env sqlite",
+    "seed": "sequelize-cli db:seed:all --env sqlite"
+  },
+  "dependencies": {
+    "sequelize": "^6.37.1",
+    "sequelize-cli": "^6.6.2",
+    "sqlite3": "^5.1.7"
+  }
+}

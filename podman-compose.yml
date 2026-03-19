@@ -1,0 +1,15 @@
+version: "3.8"
+
+services:
+  wa-system-lotto:
+    build: .
+    container_name: wa-system-lotto
+    ports:
+      - "8088:80"
+    volumes:
+      - ./database.sqlite:/var/www/html/database.sqlite
+    environment:
+      - DEV=1
+      - DB_DRIVER=sqlite
+      - CI_ENV=development
+    restart: always

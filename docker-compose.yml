@@ -1,0 +1,31 @@
+version: "3.8"
+
+networks:
+  web:
+    external: true
+
+services:
+  auto-system-lotto:
+    build: .
+    restart: always
+    container_name: auto-system-lotto
+    expose:
+      - "80"
+    ports:
+      - "80:80"
+    environment:
+      - DEV=1
+      - CI_ENV=${CI_ENV}
+      - HOST_DB=${HOST_DB}
+      - USER_DB=${USER_DB}
+      - PASS_DB=${PASS_DB}
+      - PORT_DB=${PORT_DB}
+      - NAME_DB=${NAME_DB}
+      - PORT=80
+    labels:
+      - traefik.http.routers.${route}.rule=Host(`${DOMAIN}`)
+      - traefik.http.routers.${route}.tls=true
+      - traefik.http.routers.${route}.tls.certresolver=lets-encrypt
+      - traefik.port=80
+    networks:
+      - web
